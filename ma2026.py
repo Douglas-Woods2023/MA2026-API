@@ -10,7 +10,9 @@ import json
 import requests
 import uuid
 
-DEFAULT_SERVER = "http://uk.frp.one:20017"
+DEFAULT_SERVER = "https://ma2026.minisoft.dpdns.org"
+VERSION = "1.0-pre.1"
+VERSION_SHOW = f"""MA2026 Command Line Tool Version {VERSION} """
 
 def print_json(data):
     """打印格式化的 JSON"""
@@ -198,6 +200,7 @@ def main():
                         help=f'服务器地址 (默认: {DEFAULT_SERVER})')
     parser.add_argument('--verbose', '-v', action='store_true',
                         help='显示详细信息')
+    parser.add_argument('--version', '-V', action='version', version=VERSION_SHOW)
 
     subparsers = parser.add_subparsers(dest='command', required=True,
                                        help='可用命令')

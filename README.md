@@ -242,7 +242,7 @@ ma2026.py verify-password -u john_doe -p mypassword123
 
 ## Server Configuration
 
-By default, MA2026 connects to `http://uk.frp.one:20017`. You can override this using the `--server` option on any command. For persistent changes, you can set an environment variable `MA2026_SERVER` or modify the `DEFAULT_SERVER` constant in the script.
+By default, MA2026 connects to `https://ma2026.minisoft.dpdns.org`. You can override this using the `--server` option on any command. For persistent changes, you can set an environment variable `MA2026_SERVER` or modify the `DEFAULT_SERVER` constant in the script.
 
 ---
 
